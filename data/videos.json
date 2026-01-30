@@ -1,0 +1,16 @@
+{
+  "videos": [
+    {
+      "id": "video_1",
+      "title": "✨ Instalim Dritash Ambientale",
+      "description": "Procesi i plotë i instalimit të dritave ambientale",
+      "type": "youtube",
+      "videoId": "dQw4w9WgXcQ",
+      "category": "led",
+      "duration": "5 min",
+      "date": "1 Janar 2024",
+      "views": "1.2K",
+      "thumbnail": "assets/logo.png"
+    }
+  ]
+}

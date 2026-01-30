@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - AutoDekor DONI</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="admin-header">
+            <h1>🔧 Admin Panel - AutoDekor DONI</h1>
+            <p class="subtitle">Menaxhoni videot tuaja pa prekur kod</p>
+        </header>
+
+        <section class="form-section">
+            <h2>➕ Shto Video të Re</h2>
+            <form id="videoForm" class="admin-form">
+                <input type="text" id="title" placeholder="Titulli i videos" required>
+                <textarea id="description" placeholder="Përshkrimi" required></textarea>
+                <select id="category" required>
+                    <option value="led">💡 Drita LED</option>
+                    <option value="bodykit">🚗 Bodykit</option>
+                    <option value="folie">🛡️ Folie</option>
+                </select>
+                <select id="type" required>
+                    <option value="youtube">YouTube</option>
+                    <option value="direct">Video Lokale</option>
+                </select>
+                <input type="text" id="videoId" placeholder="ID e YouTube (për YouTube)">
+                <input type="text" id="videoUrl" placeholder="URL e videos (për lokale)">
+                <input type="text" id="duration" placeholder="Kohëzgjatja (p.sh. 8 min)" required>
+                <input type="text" id="date" placeholder="Data (p.sh. 1 Janar 2024)" required>
+                <button type="submit" class="btn-submit">💾 Ruaj Videon</button>
+            </form>
+        </section>
+
+        <section class="videos-list-section">
+            <h2>📋 Videot Ekzistuese</h2>
+            <div id="videosList" class="videos-list">
+                <!-- Videot do të shfaqen këtu -->
+            </div>
+        </section>
+
+        <footer class="admin-footer">
+            <p><a href="../index.html">Kthehu në Faqen Kryesore</a></p>
+        </footer>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

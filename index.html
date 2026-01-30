@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="sq" prefix="og: https://ogp.me/ns#">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta-tags për Facebook Graph -->
+    <meta property="og:title" content="AutoDekor DONI | Dekorim & Tuning Automjetesh">
+    <meta property="og:description" content="Specializë në instalim LED, Drita Ambientale, Bodykit, Folie dhe të gjitha dekorimet për automjetin tuaj. Bëje makinën unike!">
+    <meta property="og:image" content="https://[YOUR-URL]/assets/logo.png">
+    <meta property="og:url" content="https://[YOUR-URL]/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="sq_AL">
+    
+    <title>AutoDekor DONI | Dekorim Auto</title>
+    <link rel="icon" href="assets/logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <img src="assets/logo.png" alt="AutoDekor DONI Logo" class="logo">
+        <h1>AutoDekor DONI</h1>
+        <p class="tagline">Dekorim & Tuning Automjetesh në Gjilan</p>
+    </header>
+
+    <!-- NAVIGIM -->
+    <nav>
+        <a href="#services">Shërbimet</a>
+        <a href="#videos">Video</a>
+        <a href="#contact">Porosit Tani</a>
+        <a href="admin/" class="admin-link">🔧 Admin</a>
+    </nav>
+
+    <!-- HERO SEKSION -->
+    <main>
+        <section id="hero">
+            <h2>Bëje Makinën Tënde Unike</h2>
+            <p>Instalim profesional i LED, Dritave Ambientale, Bodykit, Folie dhe çdo lloj dekorimi.</p>
+            <a href="https://wa.me/38348516403?text=Përshëndetje!+Dua+të+bëj+një+porosi+për+AutoDekor." 
+               class="btn-whatsapp" target="_blank">
+                📱 Porosit në WhatsApp
+            </a>
+        </section>
+
+        <!-- SHËRBIMET -->
+        <section id="services">
+            <h2>Shërbimet Tona</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>💡 Drita LED & Ambientale</h3>
+                    <p>Instalim i të gjitha llojeve të dritave me cilësi të lartë.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🚗 Bodykit & Maska</h3>
+                    <p>Vendosje dhe përpunim i bodykit-eve për një pamje më sportive dhe agresive.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🛡️ Folie Mbrojtëse & Dekorative</h3>
+                    <p>Vendosje foliesh me cilësi për mbrojtje nga gërvishtjet ose për një ngjyrë të re.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIDEO GALERI -->
+        <section id="videos" class="video-section">
+            <h2><span class="highlight">🎬</span> Video të Procesit nga Punët Tona</h2>
+            <p class="section-subtitle">Shikoni transformimin hap pas hapi. Çdo detaj është punë artizani.</p>
+            
+            <!-- FILTRAT -->
+            <div class="video-filters">
+                <button class="filter-btn active" data-filter="all">Të Gjitha</button>
+                <button class="filter-btn" data-filter="led">Drita LED</button>
+                <button class="filter-btn" data-filter="bodykit">Bodykit</button>
+                <button class="filter-btn" data-filter="folie">Folie</button>
+                <button class="filter-btn" data-filter="detailing">Detailing</button>
+            </div>
+            
+            <!-- KONTAJNERI PËR VIDEOT -->
+            <div class="video-gallery" id="videoContainer">
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>Duke ngarkuar videot...</p>
+                </div>
+            </div>
+            
+            <!-- BUTONI PËR MË SHUMË -->
+            <div class="center-button">
+                <a href="https://youtube.com/@autodekordoni" target="_blank" class="btn-whatsapp">
+                    ✅ Shiko të gjitha videot në YouTube
+                </a>
+                <p class="video-note"><small>Abonohuni në kanalin tonë për video të reja çdo javë!</small></p>
+            </div>
+        </section>
+
+        <!-- FORMA PËR POROSI -->
+        <section id="contact">
+            <h2>Dërgo Një Porosi ose Pyetje</h2>
+            <p>Plotëso informacionin dhe pyetja/porosia do të dërgohet <strong>direkt në WhatsApp</strong>.</p>
+
+            <form id="orderForm">
+                <input type="text" id="name" placeholder="Emri & Mbiemri" required>
+                <input type="tel" id="phone" placeholder="Numri i Telefonit" required>
+                <textarea id="message" rows="4" 
+                          placeholder="Përshkrimi i porosisë (çfarë dëshironi të bëhet, modeli i makinës, etj.)" 
+                          required></textarea>
+
+                <button type="submit" class="btn-whatsapp">
+                    📤 Dërgo Porosinë në WhatsApp
+                </button>
+            </form>
+
+            <!-- KONTAKTET DIREKTE -->
+            <div class="contact-direct">
+                <p><strong>Ose na kontaktoni direkt:</strong></p>
+                <p>📞 <a href="tel:+38348516403">+383 48 516 403</a></p>
+                <p>📱 <a href="https://wa.me/38348516403" target="_blank">WhatsApp</a></p>
+                <p>📷 <a href="https://instagram.com/autodekor_doni" target="_blank">Instagram</a></p>
+                <p>📘 <a href="https://facebook.com/share/1B1iEtd8H9/" target="_blank">Facebook</a></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2024 AutoDekor DONI. Gjilan, Kosovë.</p>
+        <p>Na gjeni: Medlin Ollbrajt, Gjilan | +383 48 516 403</p>
+        <p>
+            <a href="admin/">Paneli i Adminit</a>
+        </p>
+    </footer>
+
+    <!-- BUTONI FLUTURUES PËR ADMIN -->
+    <a href="admin/" class="admin-float-btn">🔧 Admin</a>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "AutoDekor DONI",
+  "short_name": "AutoDekor",
+  "description": "Dekorim & Tuning Automjetesh në Gjilan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a2e",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
